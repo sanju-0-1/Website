@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MCA Orientation 2026 | Achievements</title>
+
+<link rel="stylesheet" href="achievements.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<style>
+    from pathlib import Path
+
+css = r'''@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+--primary:#6B001B;
+--primary2:#8B1538;
+--gold:#D4AF37;
+--white:#fff;
+--light:#faf7f8;
+--text:#333;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{
+background:linear-gradient(135deg,#4b0012,#6B001B,#8B1538);
+background-attachment:fixed;
+color:var(--text);
+}
+.achievements{width:90%;max-width:1200px;margin:50px auto}
+.title{
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(10px);
+padding:45px;
+border-radius:22px;
+text-align:center;
+box-shadow:0 20px 40px rgba(0,0,0,.3);
+margin-bottom:60px;
+}
+.title h1{color:#fff;font-size:46px}
+.title p{color:#f3f3f3;max-width:750px;margin:15px auto;line-height:1.8}
+.card{
+position:relative;
+display:flex;
+align-items:center;
+gap:40px;
+background:#fff;
+border-radius:22px;
+overflow:hidden;
+margin:50px 0;
+box-shadow:0 15px 35px rgba(0,0,0,.25);
+transition:.45s;
+}
+.card::before{
+content:"";
+position:absolute;left:0;top:0;width:100%;height:8px;
+background:linear-gradient(to right,var(--gold),#ffe38a);
+}
+.card:hover{
+transform:translateY(-12px) scale(1.02);
+box-shadow:0 30px 60px rgba(0,0,0,.35),0 10px 30px rgba(107,0,27,.35);
+}
+.reverse{flex-direction:row-reverse}
+.image{flex:1;overflow:hidden}
+.image img{width:100%;height:360px;object-fit:cover;transition:.6s}
+.card:hover .image img{transform:scale(1.1)}
+.content{flex:1;padding:35px}
+.content h2{
+color:var(--primary);
+font-size:31px;
+margin-bottom:18px;
+}
+.content h2::after{
+content:"";
+display:block;
+width:70px;height:4px;
+background:var(--gold);
+margin-top:8px;
+border-radius:4px;
+}
+.content p{font-size:17px;line-height:1.9;color:#555}
+.content b{color:var(--primary)}
+.gallery-title{
+background:#fff;
+padding:30px;
+border-radius:20px;
+text-align:center;
+margin:70px 0 30px;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+.gallery-title h2{color:var(--primary);font-size:36px}
+.gallery-title p{margin-top:10px;color:#666}
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:22px;
+}
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:16px;
+border:5px solid #fff;
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+transition:.45s;
+}
+.gallery img:hover{
+transform:scale(1.06) rotate(-1deg);
+box-shadow:0 20px 40px rgba(107,0,27,.45);
+}
+@media(max-width:900px){
+.card,.reverse{flex-direction:column}
+.image img{height:260px}
+.title h1{font-size:34px}
+.content{padding:25px}
+}
+@media(max-width:600px){
+.title{padding:30px}
+.title h1{font-size:28px}
+.title p,.content p{font-size:15px}
+.gallery{grid-template-columns:1fr}
+}
+'''
+path="/mnt/data/achievements.css"
+Path(path).write_text(css)
+print(path)
+
+</style>
+<body>
+
+<section class="achievements">
+
+<div class="title">
+
+<h1>🏆 Student Achievements</h1>
+
+<p>
+Celebrating excellence through hackathons, seminars, workshops,
+and memorable moments of our MCA students.
+</p>
+
+</div>
+
+
+<!-- Hindusthan -->
+
+<div class="card">
+
+<div class="image">
+
+<img src="images/hindusthan.jpg" alt="">
+
+</div>
+
+<div class="content">
+
+<h2>💻 Hindusthan College of Arts & Science</h2>
+
+<p>
+
+Our MCA students successfully participated in the Hackathon
+organized by <b>Hindusthan College of Arts & Science, Coimbatore.</b>
+
+The event helped students strengthen their teamwork,
+innovation and problem-solving skills.
+
+All participants received
+<b>Certificates of Participation</b>
+for their active involvement.
+
+</p>
+
+</div>
+
+</div>
+
+
+<!-- RVS -->
+
+<div class="card reverse">
+
+<div class="image">
+
+<img src="images/rvs.jpg" alt="">
+
+</div>
+
+<div class="content">
+
+<h2>🏆 RVS College of Engineering & Technology</h2>
+
+<p>
+
+Our MCA students proudly represented the department
+at the Hackathon organized by
+<b>RVS College of Engineering & Technology.</b>
+
+The team secured the
+<b>Overall Championship Trophy</b>
+
+along with several
+
+<b>Individual Awards</b>
+
+for outstanding innovation,
+technical excellence and teamwork.
+
+</p>
+
+</div>
+
+</div>
+
+
+<!-- ================= INDUSTRIAL VISIT ================= -->
+
+<div class="card">
+
+    <div class="image">
+        <img src="images/industrial-visit.jpg" alt="Industrial Visit">
+    </div>
+
+    <div class="content">
+
+        <h2>🏭 Industrial Visit – App Innovation Technologies, Coimbatore</h2>
+
+        <p>
+            Our MCA students visited <b>App Innovation Technologies, Coimbatore</b> as part of an Industrial Visit (IV) to gain practical exposure to the IT industry. The visit provided valuable insights into software development, emerging technologies, workplace practices, and the professional environment, helping students bridge the gap between academic learning and industry expectations.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- Gallery -->
+
+<div class="gallery-title">
+
+<h2>📸 Achievements Gallery</h2>
+
+<p>
+
+Memorable moments from hackathons,
+seminars,
+award ceremonies and team activities.
+
+</p>
+
+</div>
+
+
+<div class="gallery">
+
+<img src="images/group1.jpg">
+
+<img src="images/group2.jpg">
+
+<img src="images/group3.jpg">
+
+<img src="images/group4.jpg">
+
+</div>
+
+</section>
+
+</body>
+</html>
