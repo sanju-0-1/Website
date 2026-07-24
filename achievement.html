@@ -13,9 +13,7 @@
 </head>
 
 <style>
-    from pathlib import Path
-
-css = r'''@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
 
 :root{
 --primary:#6B001B;
@@ -31,6 +29,59 @@ background:linear-gradient(135deg,#4b0012,#6B001B,#8B1538);
 background-attachment:fixed;
 color:var(--text);
 }
+
+/* ================= NAVIGATION NAVBAR ================= */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav ul li a {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 30px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+nav ul li a:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+nav ul li a[href="achievement.html"] {
+    color: #6B001B;
+    background: #fff;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+}
+
+/* ================= PAGE CONTENT ================= */
 .achievements{width:90%;max-width:1200px;margin:50px auto}
 .title{
 background:rgba(255,255,255,.12);
@@ -118,19 +169,36 @@ box-shadow:0 20px 40px rgba(107,0,27,.45);
 .title h1{font-size:34px}
 .content{padding:25px}
 }
+@media(max-width:768px){
+nav {
+    padding: 12px 10px;
+}
+nav ul {
+    gap: 10px;
+}
+nav ul li a {
+    padding: 8px 14px;
+    font-size: 13px;
+}
+}
 @media(max-width:600px){
 .title{padding:30px}
 .title h1{font-size:28px}
 .title p,.content p{font-size:15px}
 .gallery{grid-template-columns:1fr}
 }
-'''
-path="/mnt/data/achievements.css"
-Path(path).write_text(css)
-print(path)
-
 </style>
 <body>
+    <nav>
+                <ul>
+                    <li><a href="index.html">🏠 Home</a></li>
+                    <li><a href="about.html">📘 About</a></li>
+                    <li><a href="highlight.html">🌟 Highlights</a></li>
+                    <li><a href="achievement.html">🏆 Achievements</a></li>
+                    <li><a href="gallery.html">📸 Gallery</a></li>
+                    <li><a href="contact.html">✉️ Contact</a></li>
+                </ul>
+            </nav>
 
 <section class="achievements">
 
